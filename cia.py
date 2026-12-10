@@ -239,11 +239,11 @@ with tab1:
         col3, col4 = st.columns(2)
 
         with col1:
-            st.write("Average Exam Score by Parental Involvement")
-            bar_data = filtered_df.groupby("Parental_Involvement")["Exam_Score"].mean()
+            st.write("Average Exam Score by Gender")
+            bar_data = filtered_df.groupby("Gender")["Exam_Score"].mean()
             fig, ax = plt.subplots()
-            ax.bar(bar_data.index, bar_data.values, color=["skyblue", "steelblue", "navy"])
-            ax.set_xlabel("Parental Involvement")
+            ax.bar(bar_data.index, bar_data.values, color=["steelblue", "salmon"])
+            ax.set_xlabel("Gender")
             ax.set_ylabel("Average Exam Score")
             st.pyplot(fig)
             plt.close(fig)
